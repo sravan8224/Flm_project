@@ -1,0 +1,97 @@
+.wrapper {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  text-align: left;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+  background: #f8fafc;
+}
+
+.table td {
+  padding: 1.1rem 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.companyName {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.link {
+  font-size: 0.8rem;
+  color: var(--color-primary);
+}
+
+.link:hover {
+  color: var(--color-primary-accent);
+  text-decoration: underline;
+}
+
+.status {
+  text-transform: capitalize;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.active {
+  color: var(--color-success);
+  background: rgba(22, 163, 74, 0.12);
+}
+
+.public {
+  color: var(--color-primary);
+  background: rgba(37, 99, 235, 0.12);
+}
+
+.private {
+  color: var(--color-muted);
+  background: rgba(100, 116, 139, 0.15);
+}
+
+.acquired {
+  color: var(--color-warning);
+  background: rgba(217, 119, 6, 0.15);
+}
+
+.stealth {
+  color: var(--color-danger);
+  background: rgba(220, 38, 38, 0.12);
+}
+
+@media (max-width: 768px) {
+  .table th,
+  .table td {
+    padding: 0.85rem;
+    font-size: 0.9rem;
+  }
+}
+

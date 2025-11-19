@@ -1,0 +1,2002 @@
+[
+  {
+    "id": 1,
+    "name": "Apex Technologies",
+    "industry": "E-commerce",
+    "location": "Bengaluru, India",
+    "employeeCount": 2293,
+    "foundedYear": 2002,
+    "website": "https://www.apex-technologies.in",
+    "status": "public"
+  },
+  {
+    "id": 2,
+    "name": "Apex Systems",
+    "industry": "AgriTech",
+    "location": "Goa, India",
+    "employeeCount": 879,
+    "foundedYear": 2016,
+    "website": "https://www.apex-systems.in",
+    "status": "stealth"
+  },
+  {
+    "id": 3,
+    "name": "Apex Solutions",
+    "industry": "Edtech",
+    "location": "Lucknow, India",
+    "employeeCount": 3496,
+    "foundedYear": 1996,
+    "website": "https://www.apex-solutions.in",
+    "status": "active"
+  },
+  {
+    "id": 4,
+    "name": "Apex Labs",
+    "industry": "Edtech",
+    "location": "Noida, India",
+    "employeeCount": 1945,
+    "foundedYear": 2011,
+    "website": "https://www.apex-labs.in",
+    "status": "stealth"
+  },
+  {
+    "id": 5,
+    "name": "Apex Industries",
+    "industry": "Fintech",
+    "location": "Visakhapatnam, India",
+    "employeeCount": 1668,
+    "foundedYear": 2017,
+    "website": "https://www.apex-industries.in",
+    "status": "stealth"
+  },
+  {
+    "id": 6,
+    "name": "Apex Analytics",
+    "industry": "Retail",
+    "location": "Kolkata, India",
+    "employeeCount": 3719,
+    "foundedYear": 2013,
+    "website": "https://www.apex-analytics.in",
+    "status": "private"
+  },
+  {
+    "id": 7,
+    "name": "Apex Networks",
+    "industry": "Fintech",
+    "location": "Patna, India",
+    "employeeCount": 1347,
+    "foundedYear": 2017,
+    "website": "https://www.apex-networks.in",
+    "status": "acquired"
+  },
+  {
+    "id": 8,
+    "name": "Apex Ventures",
+    "industry": "SaaS",
+    "location": "Ahmedabad, India",
+    "employeeCount": 1313,
+    "foundedYear": 2001,
+    "website": "https://www.apex-ventures.in",
+    "status": "private"
+  },
+  {
+    "id": 9,
+    "name": "Apex Holdings",
+    "industry": "E-commerce",
+    "location": "Mumbai, India",
+    "employeeCount": 3152,
+    "foundedYear": 1998,
+    "website": "https://www.apex-holdings.in",
+    "status": "private"
+  },
+  {
+    "id": 10,
+    "name": "Apex Enterprises",
+    "industry": "Manufacturing",
+    "location": "Thiruvananthapuram, India",
+    "employeeCount": 2206,
+    "foundedYear": 2020,
+    "website": "https://www.apex-enterprises.in",
+    "status": "active"
+  },
+  {
+    "id": 11,
+    "name": "Apex Dynamics",
+    "industry": "Media & Entertainment",
+    "location": "Visakhapatnam, India",
+    "employeeCount": 1062,
+    "foundedYear": 2007,
+    "website": "https://www.apex-dynamics.in",
+    "status": "active"
+  },
+  {
+    "id": 12,
+    "name": "Apex Works",
+    "industry": "Mobility",
+    "location": "Jaipur, India",
+    "employeeCount": 3002,
+    "foundedYear": 2013,
+    "website": "https://www.apex-works.in",
+    "status": "public"
+  },
+  {
+    "id": 13,
+    "name": "Apex Digital",
+    "industry": "Edtech",
+    "location": "Hyderabad, India",
+    "employeeCount": 1906,
+    "foundedYear": 2019,
+    "website": "https://www.apex-digital.in",
+    "status": "private"
+  },
+  {
+    "id": 14,
+    "name": "Apex Partners",
+    "industry": "Edtech",
+    "location": "Madurai, India",
+    "employeeCount": 1947,
+    "foundedYear": 2022,
+    "website": "https://www.apex-partners.in",
+    "status": "active"
+  },
+  {
+    "id": 15,
+    "name": "Apex Consulting",
+    "industry": "Telecom",
+    "location": "Ahmedabad, India",
+    "employeeCount": 3754,
+    "foundedYear": 2015,
+    "website": "https://www.apex-consulting.in",
+    "status": "private"
+  },
+  {
+    "id": 16,
+    "name": "Apex Logistics",
+    "industry": "AI/ML",
+    "location": "Kochi, India",
+    "employeeCount": 2950,
+    "foundedYear": 2001,
+    "website": "https://www.apex-logistics.in",
+    "status": "private"
+  },
+  {
+    "id": 17,
+    "name": "Apex Media",
+    "industry": "Edtech",
+    "location": "Thiruvananthapuram, India",
+    "employeeCount": 1441,
+    "foundedYear": 2012,
+    "website": "https://www.apex-media.in",
+    "status": "public"
+  },
+  {
+    "id": 18,
+    "name": "Apex Soft",
+    "industry": "AI/ML",
+    "location": "Nagpur, India",
+    "employeeCount": 3148,
+    "foundedYear": 2003,
+    "website": "https://www.apex-soft.in",
+    "status": "stealth"
+  },
+  {
+    "id": 19,
+    "name": "Apex Energy",
+    "industry": "Gaming",
+    "location": "Vijayawada, India",
+    "employeeCount": 2696,
+    "foundedYear": 2021,
+    "website": "https://www.apex-energy.in",
+    "status": "active"
+  },
+  {
+    "id": 20,
+    "name": "Apex Foods",
+    "industry": "Gaming",
+    "location": "Vadodara, India",
+    "employeeCount": 302,
+    "foundedYear": 2020,
+    "website": "https://www.apex-foods.in",
+    "status": "private"
+  },
+  {
+    "id": 21,
+    "name": "Nova Technologies",
+    "industry": "Telecom",
+    "location": "Ahmedabad, India",
+    "employeeCount": 582,
+    "foundedYear": 2001,
+    "website": "https://www.nova-technologies.in",
+    "status": "stealth"
+  },
+  {
+    "id": 22,
+    "name": "Nova Systems",
+    "industry": "SaaS",
+    "location": "Noida, India",
+    "employeeCount": 4129,
+    "foundedYear": 2007,
+    "website": "https://www.nova-systems.in",
+    "status": "acquired"
+  },
+  {
+    "id": 23,
+    "name": "Nova Solutions",
+    "industry": "AgriTech",
+    "location": "Ahmedabad, India",
+    "employeeCount": 1183,
+    "foundedYear": 2002,
+    "website": "https://www.nova-solutions.in",
+    "status": "stealth"
+  },
+  {
+    "id": 24,
+    "name": "Nova Labs",
+    "industry": "Mobility",
+    "location": "Ahmedabad, India",
+    "employeeCount": 4828,
+    "foundedYear": 2008,
+    "website": "https://www.nova-labs.in",
+    "status": "stealth"
+  },
+  {
+    "id": 25,
+    "name": "Nova Industries",
+    "industry": "Telecom",
+    "location": "Kochi, India",
+    "employeeCount": 1836,
+    "foundedYear": 1999,
+    "website": "https://www.nova-industries.in",
+    "status": "stealth"
+  },
+  {
+    "id": 26,
+    "name": "Nova Analytics",
+    "industry": "Pharmaceuticals",
+    "location": "Mumbai, India",
+    "employeeCount": 425,
+    "foundedYear": 2022,
+    "website": "https://www.nova-analytics.in",
+    "status": "active"
+  },
+  {
+    "id": 27,
+    "name": "Nova Networks",
+    "industry": "AgriTech",
+    "location": "Mysuru, India",
+    "employeeCount": 1350,
+    "foundedYear": 2020,
+    "website": "https://www.nova-networks.in",
+    "status": "acquired"
+  },
+  {
+    "id": 28,
+    "name": "Nova Ventures",
+    "industry": "Food & Beverage",
+    "location": "Mumbai, India",
+    "employeeCount": 3192,
+    "foundedYear": 2007,
+    "website": "https://www.nova-ventures.in",
+    "status": "stealth"
+  },
+  {
+    "id": 29,
+    "name": "Nova Holdings",
+    "industry": "Media & Entertainment",
+    "location": "Surat, India",
+    "employeeCount": 2099,
+    "foundedYear": 2012,
+    "website": "https://www.nova-holdings.in",
+    "status": "active"
+  },
+  {
+    "id": 30,
+    "name": "Nova Enterprises",
+    "industry": "E-commerce",
+    "location": "Vijayawada, India",
+    "employeeCount": 4438,
+    "foundedYear": 2019,
+    "website": "https://www.nova-enterprises.in",
+    "status": "private"
+  },
+  {
+    "id": 31,
+    "name": "Nova Dynamics",
+    "industry": "SaaS",
+    "location": "Pune, India",
+    "employeeCount": 2444,
+    "foundedYear": 2008,
+    "website": "https://www.nova-dynamics.in",
+    "status": "public"
+  },
+  {
+    "id": 32,
+    "name": "Nova Works",
+    "industry": "Media & Entertainment",
+    "location": "Bengaluru, India",
+    "employeeCount": 2197,
+    "foundedYear": 2011,
+    "website": "https://www.nova-works.in",
+    "status": "public"
+  },
+  {
+    "id": 33,
+    "name": "Nova Digital",
+    "industry": "TravelTech",
+    "location": "Guwahati, India",
+    "employeeCount": 911,
+    "foundedYear": 2022,
+    "website": "https://www.nova-digital.in",
+    "status": "private"
+  },
+  {
+    "id": 34,
+    "name": "Nova Partners",
+    "industry": "TravelTech",
+    "location": "Thiruvananthapuram, India",
+    "employeeCount": 1669,
+    "foundedYear": 1999,
+    "website": "https://www.nova-partners.in",
+    "status": "private"
+  },
+  {
+    "id": 35,
+    "name": "Nova Consulting",
+    "industry": "AI/ML",
+    "location": "Visakhapatnam, India",
+    "employeeCount": 4384,
+    "foundedYear": 1995,
+    "website": "https://www.nova-consulting.in",
+    "status": "stealth"
+  },
+  {
+    "id": 36,
+    "name": "Nova Logistics",
+    "industry": "SaaS",
+    "location": "Bhubaneswar, India",
+    "employeeCount": 199,
+    "foundedYear": 1998,
+    "website": "https://www.nova-logistics.in",
+    "status": "private"
+  },
+  {
+    "id": 37,
+    "name": "Nova Media",
+    "industry": "Clean Energy",
+    "location": "Kolkata, India",
+    "employeeCount": 514,
+    "foundedYear": 2002,
+    "website": "https://www.nova-media.in",
+    "status": "stealth"
+  },
+  {
+    "id": 38,
+    "name": "Nova Soft",
+    "industry": "Edtech",
+    "location": "Mumbai, India",
+    "employeeCount": 4021,
+    "foundedYear": 2021,
+    "website": "https://www.nova-soft.in",
+    "status": "active"
+  },
+  {
+    "id": 39,
+    "name": "Nova Energy",
+    "industry": "Mobility",
+    "location": "Patna, India",
+    "employeeCount": 1070,
+    "foundedYear": 1999,
+    "website": "https://www.nova-energy.in",
+    "status": "acquired"
+  },
+  {
+    "id": 40,
+    "name": "Nova Foods",
+    "industry": "Mobility",
+    "location": "Gurugram, India",
+    "employeeCount": 2211,
+    "foundedYear": 2011,
+    "website": "https://www.nova-foods.in",
+    "status": "stealth"
+  },
+  {
+    "id": 41,
+    "name": "Zenith Technologies",
+    "industry": "Retail",
+    "location": "Noida, India",
+    "employeeCount": 4457,
+    "foundedYear": 2019,
+    "website": "https://www.zenith-technologies.in",
+    "status": "public"
+  },
+  {
+    "id": 42,
+    "name": "Zenith Systems",
+    "industry": "Clean Energy",
+    "location": "Indore, India",
+    "employeeCount": 3099,
+    "foundedYear": 2009,
+    "website": "https://www.zenith-systems.in",
+    "status": "stealth"
+  },
+  {
+    "id": 43,
+    "name": "Zenith Solutions",
+    "industry": "Media & Entertainment",
+    "location": "Pune, India",
+    "employeeCount": 2070,
+    "foundedYear": 2002,
+    "website": "https://www.zenith-solutions.in",
+    "status": "active"
+  },
+  {
+    "id": 44,
+    "name": "Zenith Labs",
+    "industry": "SaaS",
+    "location": "Bengaluru, India",
+    "employeeCount": 4859,
+    "foundedYear": 2012,
+    "website": "https://www.zenith-labs.in",
+    "status": "public"
+  },
+  {
+    "id": 45,
+    "name": "Zenith Industries",
+    "industry": "Real Estate",
+    "location": "Kolkata, India",
+    "employeeCount": 98,
+    "foundedYear": 1997,
+    "website": "https://www.zenith-industries.in",
+    "status": "active"
+  },
+  {
+    "id": 46,
+    "name": "Zenith Analytics",
+    "industry": "Gaming",
+    "location": "Mumbai, India",
+    "employeeCount": 297,
+    "foundedYear": 2022,
+    "website": "https://www.zenith-analytics.in",
+    "status": "private"
+  },
+  {
+    "id": 47,
+    "name": "Zenith Networks",
+    "industry": "Edtech",
+    "location": "Surat, India",
+    "employeeCount": 1989,
+    "foundedYear": 2003,
+    "website": "https://www.zenith-networks.in",
+    "status": "acquired"
+  },
+  {
+    "id": 48,
+    "name": "Zenith Ventures",
+    "industry": "Cybersecurity",
+    "location": "Visakhapatnam, India",
+    "employeeCount": 1123,
+    "foundedYear": 2018,
+    "website": "https://www.zenith-ventures.in",
+    "status": "stealth"
+  },
+  {
+    "id": 49,
+    "name": "Zenith Holdings",
+    "industry": "Real Estate",
+    "location": "Bhubaneswar, India",
+    "employeeCount": 2030,
+    "foundedYear": 2020,
+    "website": "https://www.zenith-holdings.in",
+    "status": "acquired"
+  },
+  {
+    "id": 50,
+    "name": "Zenith Enterprises",
+    "industry": "Retail",
+    "location": "Noida, India",
+    "employeeCount": 812,
+    "foundedYear": 1998,
+    "website": "https://www.zenith-enterprises.in",
+    "status": "acquired"
+  },
+  {
+    "id": 51,
+    "name": "Zenith Dynamics",
+    "industry": "Manufacturing",
+    "location": "Coimbatore, India",
+    "employeeCount": 3407,
+    "foundedYear": 2009,
+    "website": "https://www.zenith-dynamics.in",
+    "status": "active"
+  },
+  {
+    "id": 52,
+    "name": "Zenith Works",
+    "industry": "E-commerce",
+    "location": "Hyderabad, India",
+    "employeeCount": 3338,
+    "foundedYear": 2018,
+    "website": "https://www.zenith-works.in",
+    "status": "private"
+  },
+  {
+    "id": 53,
+    "name": "Zenith Digital",
+    "industry": "E-commerce",
+    "location": "Kolkata, India",
+    "employeeCount": 1609,
+    "foundedYear": 2001,
+    "website": "https://www.zenith-digital.in",
+    "status": "stealth"
+  },
+  {
+    "id": 54,
+    "name": "Zenith Partners",
+    "industry": "Media & Entertainment",
+    "location": "Chennai, India",
+    "employeeCount": 3496,
+    "foundedYear": 2000,
+    "website": "https://www.zenith-partners.in",
+    "status": "private"
+  },
+  {
+    "id": 55,
+    "name": "Zenith Consulting",
+    "industry": "Media & Entertainment",
+    "location": "Kolkata, India",
+    "employeeCount": 657,
+    "foundedYear": 2009,
+    "website": "https://www.zenith-consulting.in",
+    "status": "stealth"
+  },
+  {
+    "id": 56,
+    "name": "Zenith Logistics",
+    "industry": "E-commerce",
+    "location": "Hyderabad, India",
+    "employeeCount": 4468,
+    "foundedYear": 2021,
+    "website": "https://www.zenith-logistics.in",
+    "status": "active"
+  },
+  {
+    "id": 57,
+    "name": "Zenith Media",
+    "industry": "Edtech",
+    "location": "Guwahati, India",
+    "employeeCount": 1976,
+    "foundedYear": 2000,
+    "website": "https://www.zenith-media.in",
+    "status": "acquired"
+  },
+  {
+    "id": 58,
+    "name": "Zenith Soft",
+    "industry": "Pharmaceuticals",
+    "location": "Bhubaneswar, India",
+    "employeeCount": 1791,
+    "foundedYear": 2022,
+    "website": "https://www.zenith-soft.in",
+    "status": "acquired"
+  },
+  {
+    "id": 59,
+    "name": "Zenith Energy",
+    "industry": "Healthtech",
+    "location": "Gurugram, India",
+    "employeeCount": 3144,
+    "foundedYear": 1995,
+    "website": "https://www.zenith-energy.in",
+    "status": "acquired"
+  },
+  {
+    "id": 60,
+    "name": "Zenith Foods",
+    "industry": "Logistics",
+    "location": "Guwahati, India",
+    "employeeCount": 3767,
+    "foundedYear": 2004,
+    "website": "https://www.zenith-foods.in",
+    "status": "acquired"
+  },
+  {
+    "id": 61,
+    "name": "Quantum Technologies",
+    "industry": "Mobility",
+    "location": "Vijayawada, India",
+    "employeeCount": 4026,
+    "foundedYear": 1999,
+    "website": "https://www.quantum-technologies.in",
+    "status": "public"
+  },
+  {
+    "id": 62,
+    "name": "Quantum Systems",
+    "industry": "Clean Energy",
+    "location": "Noida, India",
+    "employeeCount": 519,
+    "foundedYear": 2013,
+    "website": "https://www.quantum-systems.in",
+    "status": "stealth"
+  },
+  {
+    "id": 63,
+    "name": "Quantum Solutions",
+    "industry": "Healthtech",
+    "location": "Goa, India",
+    "employeeCount": 2609,
+    "foundedYear": 1996,
+    "website": "https://www.quantum-solutions.in",
+    "status": "active"
+  },
+  {
+    "id": 64,
+    "name": "Quantum Labs",
+    "industry": "Real Estate",
+    "location": "Bhubaneswar, India",
+    "employeeCount": 4159,
+    "foundedYear": 2022,
+    "website": "https://www.quantum-labs.in",
+    "status": "stealth"
+  },
+  {
+    "id": 65,
+    "name": "Quantum Industries",
+    "industry": "AI/ML",
+    "location": "Hyderabad, India",
+    "employeeCount": 4200,
+    "foundedYear": 1997,
+    "website": "https://www.quantum-industries.in",
+    "status": "public"
+  },
+  {
+    "id": 66,
+    "name": "Quantum Analytics",
+    "industry": "Edtech",
+    "location": "Thiruvananthapuram, India",
+    "employeeCount": 596,
+    "foundedYear": 2016,
+    "website": "https://www.quantum-analytics.in",
+    "status": "public"
+  },
+  {
+    "id": 67,
+    "name": "Quantum Networks",
+    "industry": "Telecom",
+    "location": "Pune, India",
+    "employeeCount": 4706,
+    "foundedYear": 2002,
+    "website": "https://www.quantum-networks.in",
+    "status": "stealth"
+  },
+  {
+    "id": 68,
+    "name": "Quantum Ventures",
+    "industry": "Food & Beverage",
+    "location": "Hyderabad, India",
+    "employeeCount": 711,
+    "foundedYear": 2008,
+    "website": "https://www.quantum-ventures.in",
+    "status": "stealth"
+  },
+  {
+    "id": 69,
+    "name": "Quantum Holdings",
+    "industry": "Real Estate",
+    "location": "Surat, India",
+    "employeeCount": 2631,
+    "foundedYear": 2003,
+    "website": "https://www.quantum-holdings.in",
+    "status": "public"
+  },
+  {
+    "id": 70,
+    "name": "Quantum Enterprises",
+    "industry": "SaaS",
+    "location": "Kolkata, India",
+    "employeeCount": 2215,
+    "foundedYear": 2007,
+    "website": "https://www.quantum-enterprises.in",
+    "status": "public"
+  },
+  {
+    "id": 71,
+    "name": "Quantum Dynamics",
+    "industry": "Clean Energy",
+    "location": "Nagpur, India",
+    "employeeCount": 2630,
+    "foundedYear": 2019,
+    "website": "https://www.quantum-dynamics.in",
+    "status": "active"
+  },
+  {
+    "id": 72,
+    "name": "Quantum Works",
+    "industry": "Fintech",
+    "location": "Nagpur, India",
+    "employeeCount": 4652,
+    "foundedYear": 1998,
+    "website": "https://www.quantum-works.in",
+    "status": "active"
+  },
+  {
+    "id": 73,
+    "name": "Quantum Digital",
+    "industry": "Mobility",
+    "location": "Noida, India",
+    "employeeCount": 4184,
+    "foundedYear": 2003,
+    "website": "https://www.quantum-digital.in",
+    "status": "public"
+  },
+  {
+    "id": 74,
+    "name": "Quantum Partners",
+    "industry": "Manufacturing",
+    "location": "Udaipur, India",
+    "employeeCount": 603,
+    "foundedYear": 2023,
+    "website": "https://www.quantum-partners.in",
+    "status": "public"
+  },
+  {
+    "id": 75,
+    "name": "Quantum Consulting",
+    "industry": "Manufacturing",
+    "location": "Jaipur, India",
+    "employeeCount": 1332,
+    "foundedYear": 2009,
+    "website": "https://www.quantum-consulting.in",
+    "status": "stealth"
+  },
+  {
+    "id": 76,
+    "name": "Quantum Logistics",
+    "industry": "Clean Energy",
+    "location": "Thiruvananthapuram, India",
+    "employeeCount": 4373,
+    "foundedYear": 1995,
+    "website": "https://www.quantum-logistics.in",
+    "status": "stealth"
+  },
+  {
+    "id": 77,
+    "name": "Quantum Media",
+    "industry": "Clean Energy",
+    "location": "Guwahati, India",
+    "employeeCount": 888,
+    "foundedYear": 2023,
+    "website": "https://www.quantum-media.in",
+    "status": "public"
+  },
+  {
+    "id": 78,
+    "name": "Quantum Soft",
+    "industry": "Logistics",
+    "location": "Pune, India",
+    "employeeCount": 916,
+    "foundedYear": 2018,
+    "website": "https://www.quantum-soft.in",
+    "status": "stealth"
+  },
+  {
+    "id": 79,
+    "name": "Quantum Energy",
+    "industry": "AgriTech",
+    "location": "Ahmedabad, India",
+    "employeeCount": 2348,
+    "foundedYear": 2014,
+    "website": "https://www.quantum-energy.in",
+    "status": "public"
+  },
+  {
+    "id": 80,
+    "name": "Quantum Foods",
+    "industry": "SaaS",
+    "location": "Noida, India",
+    "employeeCount": 2202,
+    "foundedYear": 2011,
+    "website": "https://www.quantum-foods.in",
+    "status": "acquired"
+  },
+  {
+    "id": 81,
+    "name": "Vertex Technologies",
+    "industry": "Logistics",
+    "location": "Udaipur, India",
+    "employeeCount": 456,
+    "foundedYear": 1997,
+    "website": "https://www.vertex-technologies.in",
+    "status": "acquired"
+  },
+  {
+    "id": 82,
+    "name": "Vertex Systems",
+    "industry": "Logistics",
+    "location": "Hyderabad, India",
+    "employeeCount": 69,
+    "foundedYear": 2005,
+    "website": "https://www.vertex-systems.in",
+    "status": "public"
+  },
+  {
+    "id": 83,
+    "name": "Vertex Solutions",
+    "industry": "Logistics",
+    "location": "Gurugram, India",
+    "employeeCount": 3659,
+    "foundedYear": 2012,
+    "website": "https://www.vertex-solutions.in",
+    "status": "acquired"
+  },
+  {
+    "id": 84,
+    "name": "Vertex Labs",
+    "industry": "Mobility",
+    "location": "Bengaluru, India",
+    "employeeCount": 956,
+    "foundedYear": 1997,
+    "website": "https://www.vertex-labs.in",
+    "status": "public"
+  },
+  {
+    "id": 85,
+    "name": "Vertex Industries",
+    "industry": "Mobility",
+    "location": "Hyderabad, India",
+    "employeeCount": 3064,
+    "foundedYear": 2013,
+    "website": "https://www.vertex-industries.in",
+    "status": "stealth"
+  },
+  {
+    "id": 86,
+    "name": "Vertex Analytics",
+    "industry": "AgriTech",
+    "location": "Coimbatore, India",
+    "employeeCount": 1084,
+    "foundedYear": 1996,
+    "website": "https://www.vertex-analytics.in",
+    "status": "private"
+  },
+  {
+    "id": 87,
+    "name": "Vertex Networks",
+    "industry": "Manufacturing",
+    "location": "Udaipur, India",
+    "employeeCount": 366,
+    "foundedYear": 2023,
+    "website": "https://www.vertex-networks.in",
+    "status": "private"
+  },
+  {
+    "id": 88,
+    "name": "Vertex Ventures",
+    "industry": "Cybersecurity",
+    "location": "Vijayawada, India",
+    "employeeCount": 2084,
+    "foundedYear": 2016,
+    "website": "https://www.vertex-ventures.in",
+    "status": "active"
+  },
+  {
+    "id": 89,
+    "name": "Vertex Holdings",
+    "industry": "Manufacturing",
+    "location": "Patna, India",
+    "employeeCount": 4626,
+    "foundedYear": 2023,
+    "website": "https://www.vertex-holdings.in",
+    "status": "acquired"
+  },
+  {
+    "id": 90,
+    "name": "Vertex Enterprises",
+    "industry": "Food & Beverage",
+    "location": "Goa, India",
+    "employeeCount": 1306,
+    "foundedYear": 2002,
+    "website": "https://www.vertex-enterprises.in",
+    "status": "public"
+  },
+  {
+    "id": 91,
+    "name": "Vertex Dynamics",
+    "industry": "AI/ML",
+    "location": "Udaipur, India",
+    "employeeCount": 3417,
+    "foundedYear": 1995,
+    "website": "https://www.vertex-dynamics.in",
+    "status": "public"
+  },
+  {
+    "id": 92,
+    "name": "Vertex Works",
+    "industry": "SaaS",
+    "location": "Bhopal, India",
+    "employeeCount": 3412,
+    "foundedYear": 2020,
+    "website": "https://www.vertex-works.in",
+    "status": "public"
+  },
+  {
+    "id": 93,
+    "name": "Vertex Digital",
+    "industry": "Logistics",
+    "location": "Gurugram, India",
+    "employeeCount": 925,
+    "foundedYear": 2007,
+    "website": "https://www.vertex-digital.in",
+    "status": "active"
+  },
+  {
+    "id": 94,
+    "name": "Vertex Partners",
+    "industry": "Pharmaceuticals",
+    "location": "Kolkata, India",
+    "employeeCount": 1674,
+    "foundedYear": 2021,
+    "website": "https://www.vertex-partners.in",
+    "status": "acquired"
+  },
+  {
+    "id": 95,
+    "name": "Vertex Consulting",
+    "industry": "Manufacturing",
+    "location": "Jaipur, India",
+    "employeeCount": 1904,
+    "foundedYear": 2002,
+    "website": "https://www.vertex-consulting.in",
+    "status": "active"
+  },
+  {
+    "id": 96,
+    "name": "Vertex Logistics",
+    "industry": "Cybersecurity",
+    "location": "Indore, India",
+    "employeeCount": 2729,
+    "foundedYear": 2003,
+    "website": "https://www.vertex-logistics.in",
+    "status": "active"
+  },
+  {
+    "id": 97,
+    "name": "Vertex Media",
+    "industry": "Logistics",
+    "location": "Kochi, India",
+    "employeeCount": 4213,
+    "foundedYear": 2007,
+    "website": "https://www.vertex-media.in",
+    "status": "stealth"
+  },
+  {
+    "id": 98,
+    "name": "Vertex Soft",
+    "industry": "SaaS",
+    "location": "Bengaluru, India",
+    "employeeCount": 984,
+    "foundedYear": 2023,
+    "website": "https://www.vertex-soft.in",
+    "status": "private"
+  },
+  {
+    "id": 99,
+    "name": "Vertex Energy",
+    "industry": "AI/ML",
+    "location": "Lucknow, India",
+    "employeeCount": 2214,
+    "foundedYear": 1996,
+    "website": "https://www.vertex-energy.in",
+    "status": "active"
+  },
+  {
+    "id": 100,
+    "name": "Vertex Foods",
+    "industry": "Food & Beverage",
+    "location": "Coimbatore, India",
+    "employeeCount": 2871,
+    "foundedYear": 2018,
+    "website": "https://www.vertex-foods.in",
+    "status": "private"
+  },
+  {
+    "id": 101,
+    "name": "Nimbus Technologies",
+    "industry": "Retail",
+    "location": "Thiruvananthapuram, India",
+    "employeeCount": 4229,
+    "foundedYear": 1998,
+    "website": "https://www.nimbus-technologies.in",
+    "status": "acquired"
+  },
+  {
+    "id": 102,
+    "name": "Nimbus Systems",
+    "industry": "Real Estate",
+    "location": "Noida, India",
+    "employeeCount": 2126,
+    "foundedYear": 1996,
+    "website": "https://www.nimbus-systems.in",
+    "status": "acquired"
+  },
+  {
+    "id": 103,
+    "name": "Nimbus Solutions",
+    "industry": "Fintech",
+    "location": "Surat, India",
+    "employeeCount": 4450,
+    "foundedYear": 2016,
+    "website": "https://www.nimbus-solutions.in",
+    "status": "public"
+  },
+  {
+    "id": 104,
+    "name": "Nimbus Labs",
+    "industry": "Manufacturing",
+    "location": "Coimbatore, India",
+    "employeeCount": 613,
+    "foundedYear": 2016,
+    "website": "https://www.nimbus-labs.in",
+    "status": "private"
+  },
+  {
+    "id": 105,
+    "name": "Nimbus Industries",
+    "industry": "Food & Beverage",
+    "location": "Chandigarh, India",
+    "employeeCount": 1060,
+    "foundedYear": 2018,
+    "website": "https://www.nimbus-industries.in",
+    "status": "private"
+  },
+  {
+    "id": 106,
+    "name": "Nimbus Analytics",
+    "industry": "TravelTech",
+    "location": "Jaipur, India",
+    "employeeCount": 3385,
+    "foundedYear": 2005,
+    "website": "https://www.nimbus-analytics.in",
+    "status": "acquired"
+  },
+  {
+    "id": 107,
+    "name": "Nimbus Networks",
+    "industry": "Clean Energy",
+    "location": "Visakhapatnam, India",
+    "employeeCount": 1082,
+    "foundedYear": 2001,
+    "website": "https://www.nimbus-networks.in",
+    "status": "acquired"
+  },
+  {
+    "id": 108,
+    "name": "Nimbus Ventures",
+    "industry": "Telecom",
+    "location": "Vijayawada, India",
+    "employeeCount": 1465,
+    "foundedYear": 2014,
+    "website": "https://www.nimbus-ventures.in",
+    "status": "stealth"
+  },
+  {
+    "id": 109,
+    "name": "Nimbus Holdings",
+    "industry": "Clean Energy",
+    "location": "Indore, India",
+    "employeeCount": 4528,
+    "foundedYear": 2021,
+    "website": "https://www.nimbus-holdings.in",
+    "status": "active"
+  },
+  {
+    "id": 110,
+    "name": "Nimbus Enterprises",
+    "industry": "Clean Energy",
+    "location": "Jaipur, India",
+    "employeeCount": 1761,
+    "foundedYear": 2008,
+    "website": "https://www.nimbus-enterprises.in",
+    "status": "stealth"
+  },
+  {
+    "id": 111,
+    "name": "Nimbus Dynamics",
+    "industry": "Food & Beverage",
+    "location": "Mysuru, India",
+    "employeeCount": 2679,
+    "foundedYear": 2009,
+    "website": "https://www.nimbus-dynamics.in",
+    "status": "acquired"
+  },
+  {
+    "id": 112,
+    "name": "Nimbus Works",
+    "industry": "Media & Entertainment",
+    "location": "Vijayawada, India",
+    "employeeCount": 1790,
+    "foundedYear": 2011,
+    "website": "https://www.nimbus-works.in",
+    "status": "acquired"
+  },
+  {
+    "id": 113,
+    "name": "Nimbus Digital",
+    "industry": "AI/ML",
+    "location": "Vijayawada, India",
+    "employeeCount": 734,
+    "foundedYear": 2004,
+    "website": "https://www.nimbus-digital.in",
+    "status": "stealth"
+  },
+  {
+    "id": 114,
+    "name": "Nimbus Partners",
+    "industry": "Food & Beverage",
+    "location": "Chandigarh, India",
+    "employeeCount": 805,
+    "foundedYear": 2021,
+    "website": "https://www.nimbus-partners.in",
+    "status": "public"
+  },
+  {
+    "id": 115,
+    "name": "Nimbus Consulting",
+    "industry": "Clean Energy",
+    "location": "Kolkata, India",
+    "employeeCount": 1671,
+    "foundedYear": 1999,
+    "website": "https://www.nimbus-consulting.in",
+    "status": "active"
+  },
+  {
+    "id": 116,
+    "name": "Nimbus Logistics",
+    "industry": "Healthtech",
+    "location": "Kolkata, India",
+    "employeeCount": 3932,
+    "foundedYear": 2014,
+    "website": "https://www.nimbus-logistics.in",
+    "status": "active"
+  },
+  {
+    "id": 117,
+    "name": "Nimbus Media",
+    "industry": "Media & Entertainment",
+    "location": "Coimbatore, India",
+    "employeeCount": 4755,
+    "foundedYear": 2001,
+    "website": "https://www.nimbus-media.in",
+    "status": "acquired"
+  },
+  {
+    "id": 118,
+    "name": "Nimbus Soft",
+    "industry": "Pharmaceuticals",
+    "location": "Indore, India",
+    "employeeCount": 2038,
+    "foundedYear": 1999,
+    "website": "https://www.nimbus-soft.in",
+    "status": "active"
+  },
+  {
+    "id": 119,
+    "name": "Nimbus Energy",
+    "industry": "E-commerce",
+    "location": "Patna, India",
+    "employeeCount": 3522,
+    "foundedYear": 2002,
+    "website": "https://www.nimbus-energy.in",
+    "status": "public"
+  },
+  {
+    "id": 120,
+    "name": "Nimbus Foods",
+    "industry": "TravelTech",
+    "location": "Nagpur, India",
+    "employeeCount": 451,
+    "foundedYear": 2012,
+    "website": "https://www.nimbus-foods.in",
+    "status": "public"
+  },
+  {
+    "id": 121,
+    "name": "Aurora Technologies",
+    "industry": "E-commerce",
+    "location": "Nagpur, India",
+    "employeeCount": 1132,
+    "foundedYear": 2020,
+    "website": "https://www.aurora-technologies.in",
+    "status": "acquired"
+  },
+  {
+    "id": 122,
+    "name": "Aurora Systems",
+    "industry": "TravelTech",
+    "location": "Visakhapatnam, India",
+    "employeeCount": 4917,
+    "foundedYear": 2005,
+    "website": "https://www.aurora-systems.in",
+    "status": "acquired"
+  },
+  {
+    "id": 123,
+    "name": "Aurora Solutions",
+    "industry": "Food & Beverage",
+    "location": "Vadodara, India",
+    "employeeCount": 4175,
+    "foundedYear": 2008,
+    "website": "https://www.aurora-solutions.in",
+    "status": "stealth"
+  },
+  {
+    "id": 124,
+    "name": "Aurora Labs",
+    "industry": "Media & Entertainment",
+    "location": "Udaipur, India",
+    "employeeCount": 1343,
+    "foundedYear": 2018,
+    "website": "https://www.aurora-labs.in",
+    "status": "acquired"
+  },
+  {
+    "id": 125,
+    "name": "Aurora Industries",
+    "industry": "Media & Entertainment",
+    "location": "Ahmedabad, India",
+    "employeeCount": 2065,
+    "foundedYear": 2021,
+    "website": "https://www.aurora-industries.in",
+    "status": "private"
+  },
+  {
+    "id": 126,
+    "name": "Aurora Analytics",
+    "industry": "TravelTech",
+    "location": "Bhubaneswar, India",
+    "employeeCount": 1999,
+    "foundedYear": 2003,
+    "website": "https://www.aurora-analytics.in",
+    "status": "acquired"
+  },
+  {
+    "id": 127,
+    "name": "Aurora Networks",
+    "industry": "Edtech",
+    "location": "Trichy, India",
+    "employeeCount": 2380,
+    "foundedYear": 2002,
+    "website": "https://www.aurora-networks.in",
+    "status": "private"
+  },
+  {
+    "id": 128,
+    "name": "Aurora Ventures",
+    "industry": "SaaS",
+    "location": "Chandigarh, India",
+    "employeeCount": 4464,
+    "foundedYear": 1997,
+    "website": "https://www.aurora-ventures.in",
+    "status": "public"
+  },
+  {
+    "id": 129,
+    "name": "Aurora Holdings",
+    "industry": "AgriTech",
+    "location": "Kolkata, India",
+    "employeeCount": 3177,
+    "foundedYear": 2017,
+    "website": "https://www.aurora-holdings.in",
+    "status": "public"
+  },
+  {
+    "id": 130,
+    "name": "Aurora Enterprises",
+    "industry": "Cybersecurity",
+    "location": "Mumbai, India",
+    "employeeCount": 3438,
+    "foundedYear": 2008,
+    "website": "https://www.aurora-enterprises.in",
+    "status": "private"
+  },
+  {
+    "id": 131,
+    "name": "Aurora Dynamics",
+    "industry": "Mobility",
+    "location": "Nagpur, India",
+    "employeeCount": 3446,
+    "foundedYear": 1996,
+    "website": "https://www.aurora-dynamics.in",
+    "status": "public"
+  },
+  {
+    "id": 132,
+    "name": "Aurora Works",
+    "industry": "Retail",
+    "location": "Indore, India",
+    "employeeCount": 4824,
+    "foundedYear": 2017,
+    "website": "https://www.aurora-works.in",
+    "status": "active"
+  },
+  {
+    "id": 133,
+    "name": "Aurora Digital",
+    "industry": "Real Estate",
+    "location": "Indore, India",
+    "employeeCount": 3947,
+    "foundedYear": 1995,
+    "website": "https://www.aurora-digital.in",
+    "status": "private"
+  },
+  {
+    "id": 134,
+    "name": "Aurora Partners",
+    "industry": "Clean Energy",
+    "location": "Patna, India",
+    "employeeCount": 3234,
+    "foundedYear": 2022,
+    "website": "https://www.aurora-partners.in",
+    "status": "acquired"
+  },
+  {
+    "id": 135,
+    "name": "Aurora Consulting",
+    "industry": "Mobility",
+    "location": "Goa, India",
+    "employeeCount": 4513,
+    "foundedYear": 2020,
+    "website": "https://www.aurora-consulting.in",
+    "status": "stealth"
+  },
+  {
+    "id": 136,
+    "name": "Aurora Logistics",
+    "industry": "Gaming",
+    "location": "Bhubaneswar, India",
+    "employeeCount": 1837,
+    "foundedYear": 2003,
+    "website": "https://www.aurora-logistics.in",
+    "status": "acquired"
+  },
+  {
+    "id": 137,
+    "name": "Aurora Media",
+    "industry": "Pharmaceuticals",
+    "location": "Bengaluru, India",
+    "employeeCount": 3225,
+    "foundedYear": 2005,
+    "website": "https://www.aurora-media.in",
+    "status": "acquired"
+  },
+  {
+    "id": 138,
+    "name": "Aurora Soft",
+    "industry": "AI/ML",
+    "location": "Vadodara, India",
+    "employeeCount": 3868,
+    "foundedYear": 1999,
+    "website": "https://www.aurora-soft.in",
+    "status": "stealth"
+  },
+  {
+    "id": 139,
+    "name": "Aurora Energy",
+    "industry": "Mobility",
+    "location": "Bengaluru, India",
+    "employeeCount": 3267,
+    "foundedYear": 2013,
+    "website": "https://www.aurora-energy.in",
+    "status": "stealth"
+  },
+  {
+    "id": 140,
+    "name": "Aurora Foods",
+    "industry": "Fintech",
+    "location": "Mumbai, India",
+    "employeeCount": 3551,
+    "foundedYear": 1999,
+    "website": "https://www.aurora-foods.in",
+    "status": "acquired"
+  },
+  {
+    "id": 141,
+    "name": "Stellar Technologies",
+    "industry": "AI/ML",
+    "location": "Hyderabad, India",
+    "employeeCount": 2171,
+    "foundedYear": 2007,
+    "website": "https://www.stellar-technologies.in",
+    "status": "private"
+  },
+  {
+    "id": 142,
+    "name": "Stellar Systems",
+    "industry": "Cybersecurity",
+    "location": "Nagpur, India",
+    "employeeCount": 2717,
+    "foundedYear": 2005,
+    "website": "https://www.stellar-systems.in",
+    "status": "acquired"
+  },
+  {
+    "id": 143,
+    "name": "Stellar Solutions",
+    "industry": "Logistics",
+    "location": "Patna, India",
+    "employeeCount": 3493,
+    "foundedYear": 2003,
+    "website": "https://www.stellar-solutions.in",
+    "status": "active"
+  },
+  {
+    "id": 144,
+    "name": "Stellar Labs",
+    "industry": "Pharmaceuticals",
+    "location": "Bengaluru, India",
+    "employeeCount": 4458,
+    "foundedYear": 1996,
+    "website": "https://www.stellar-labs.in",
+    "status": "private"
+  },
+  {
+    "id": 145,
+    "name": "Stellar Industries",
+    "industry": "Gaming",
+    "location": "Mysuru, India",
+    "employeeCount": 602,
+    "foundedYear": 2019,
+    "website": "https://www.stellar-industries.in",
+    "status": "active"
+  },
+  {
+    "id": 146,
+    "name": "Stellar Analytics",
+    "industry": "Fintech",
+    "location": "Kolkata, India",
+    "employeeCount": 1673,
+    "foundedYear": 2021,
+    "website": "https://www.stellar-analytics.in",
+    "status": "active"
+  },
+  {
+    "id": 147,
+    "name": "Stellar Networks",
+    "industry": "Food & Beverage",
+    "location": "Chennai, India",
+    "employeeCount": 1994,
+    "foundedYear": 1999,
+    "website": "https://www.stellar-networks.in",
+    "status": "acquired"
+  },
+  {
+    "id": 148,
+    "name": "Stellar Ventures",
+    "industry": "E-commerce",
+    "location": "Lucknow, India",
+    "employeeCount": 1825,
+    "foundedYear": 2009,
+    "website": "https://www.stellar-ventures.in",
+    "status": "private"
+  },
+  {
+    "id": 149,
+    "name": "Stellar Holdings",
+    "industry": "Manufacturing",
+    "location": "Gurugram, India",
+    "employeeCount": 978,
+    "foundedYear": 2019,
+    "website": "https://www.stellar-holdings.in",
+    "status": "public"
+  },
+  {
+    "id": 150,
+    "name": "Stellar Enterprises",
+    "industry": "Clean Energy",
+    "location": "Pune, India",
+    "employeeCount": 4780,
+    "foundedYear": 1995,
+    "website": "https://www.stellar-enterprises.in",
+    "status": "private"
+  },
+  {
+    "id": 151,
+    "name": "Stellar Dynamics",
+    "industry": "Real Estate",
+    "location": "Vijayawada, India",
+    "employeeCount": 3114,
+    "foundedYear": 2007,
+    "website": "https://www.stellar-dynamics.in",
+    "status": "public"
+  },
+  {
+    "id": 152,
+    "name": "Stellar Works",
+    "industry": "Edtech",
+    "location": "Lucknow, India",
+    "employeeCount": 2029,
+    "foundedYear": 1998,
+    "website": "https://www.stellar-works.in",
+    "status": "private"
+  },
+  {
+    "id": 153,
+    "name": "Stellar Digital",
+    "industry": "Food & Beverage",
+    "location": "Bhopal, India",
+    "employeeCount": 1031,
+    "foundedYear": 2020,
+    "website": "https://www.stellar-digital.in",
+    "status": "stealth"
+  },
+  {
+    "id": 154,
+    "name": "Stellar Partners",
+    "industry": "Healthtech",
+    "location": "Kochi, India",
+    "employeeCount": 4404,
+    "foundedYear": 2008,
+    "website": "https://www.stellar-partners.in",
+    "status": "private"
+  },
+  {
+    "id": 155,
+    "name": "Stellar Consulting",
+    "industry": "Edtech",
+    "location": "Surat, India",
+    "employeeCount": 2835,
+    "foundedYear": 1995,
+    "website": "https://www.stellar-consulting.in",
+    "status": "acquired"
+  },
+  {
+    "id": 156,
+    "name": "Stellar Logistics",
+    "industry": "Pharmaceuticals",
+    "location": "Pune, India",
+    "employeeCount": 3591,
+    "foundedYear": 2006,
+    "website": "https://www.stellar-logistics.in",
+    "status": "acquired"
+  },
+  {
+    "id": 157,
+    "name": "Stellar Media",
+    "industry": "AgriTech",
+    "location": "Coimbatore, India",
+    "employeeCount": 1482,
+    "foundedYear": 2018,
+    "website": "https://www.stellar-media.in",
+    "status": "stealth"
+  },
+  {
+    "id": 158,
+    "name": "Stellar Soft",
+    "industry": "Logistics",
+    "location": "Thiruvananthapuram, India",
+    "employeeCount": 4448,
+    "foundedYear": 2019,
+    "website": "https://www.stellar-soft.in",
+    "status": "acquired"
+  },
+  {
+    "id": 159,
+    "name": "Stellar Energy",
+    "industry": "Media & Entertainment",
+    "location": "Coimbatore, India",
+    "employeeCount": 4893,
+    "foundedYear": 2003,
+    "website": "https://www.stellar-energy.in",
+    "status": "private"
+  },
+  {
+    "id": 160,
+    "name": "Stellar Foods",
+    "industry": "Gaming",
+    "location": "Vadodara, India",
+    "employeeCount": 749,
+    "foundedYear": 2003,
+    "website": "https://www.stellar-foods.in",
+    "status": "acquired"
+  },
+  {
+    "id": 161,
+    "name": "Fusion Technologies",
+    "industry": "Gaming",
+    "location": "Patna, India",
+    "employeeCount": 3846,
+    "foundedYear": 2013,
+    "website": "https://www.fusion-technologies.in",
+    "status": "stealth"
+  },
+  {
+    "id": 162,
+    "name": "Fusion Systems",
+    "industry": "Telecom",
+    "location": "Chandigarh, India",
+    "employeeCount": 275,
+    "foundedYear": 2010,
+    "website": "https://www.fusion-systems.in",
+    "status": "private"
+  },
+  {
+    "id": 163,
+    "name": "Fusion Solutions",
+    "industry": "AI/ML",
+    "location": "Bhubaneswar, India",
+    "employeeCount": 1777,
+    "foundedYear": 2006,
+    "website": "https://www.fusion-solutions.in",
+    "status": "private"
+  },
+  {
+    "id": 164,
+    "name": "Fusion Labs",
+    "industry": "SaaS",
+    "location": "Ahmedabad, India",
+    "employeeCount": 4923,
+    "foundedYear": 2017,
+    "website": "https://www.fusion-labs.in",
+    "status": "private"
+  },
+  {
+    "id": 165,
+    "name": "Fusion Industries",
+    "industry": "Mobility",
+    "location": "Bengaluru, India",
+    "employeeCount": 4272,
+    "foundedYear": 2001,
+    "website": "https://www.fusion-industries.in",
+    "status": "active"
+  },
+  {
+    "id": 166,
+    "name": "Fusion Analytics",
+    "industry": "Gaming",
+    "location": "Goa, India",
+    "employeeCount": 3369,
+    "foundedYear": 2010,
+    "website": "https://www.fusion-analytics.in",
+    "status": "stealth"
+  },
+  {
+    "id": 167,
+    "name": "Fusion Networks",
+    "industry": "Gaming",
+    "location": "Trichy, India",
+    "employeeCount": 3940,
+    "foundedYear": 2015,
+    "website": "https://www.fusion-networks.in",
+    "status": "acquired"
+  },
+  {
+    "id": 168,
+    "name": "Fusion Ventures",
+    "industry": "Media & Entertainment",
+    "location": "Bhopal, India",
+    "employeeCount": 181,
+    "foundedYear": 1997,
+    "website": "https://www.fusion-ventures.in",
+    "status": "private"
+  },
+  {
+    "id": 169,
+    "name": "Fusion Holdings",
+    "industry": "Gaming",
+    "location": "Indore, India",
+    "employeeCount": 2033,
+    "foundedYear": 2004,
+    "website": "https://www.fusion-holdings.in",
+    "status": "stealth"
+  },
+  {
+    "id": 170,
+    "name": "Fusion Enterprises",
+    "industry": "Manufacturing",
+    "location": "Bhubaneswar, India",
+    "employeeCount": 4574,
+    "foundedYear": 2011,
+    "website": "https://www.fusion-enterprises.in",
+    "status": "private"
+  },
+  {
+    "id": 171,
+    "name": "Fusion Dynamics",
+    "industry": "Retail",
+    "location": "Goa, India",
+    "employeeCount": 4548,
+    "foundedYear": 2005,
+    "website": "https://www.fusion-dynamics.in",
+    "status": "private"
+  },
+  {
+    "id": 172,
+    "name": "Fusion Works",
+    "industry": "Media & Entertainment",
+    "location": "Ahmedabad, India",
+    "employeeCount": 2551,
+    "foundedYear": 2003,
+    "website": "https://www.fusion-works.in",
+    "status": "public"
+  },
+  {
+    "id": 173,
+    "name": "Fusion Digital",
+    "industry": "E-commerce",
+    "location": "Goa, India",
+    "employeeCount": 1617,
+    "foundedYear": 2005,
+    "website": "https://www.fusion-digital.in",
+    "status": "active"
+  },
+  {
+    "id": 174,
+    "name": "Fusion Partners",
+    "industry": "Mobility",
+    "location": "Patna, India",
+    "employeeCount": 1556,
+    "foundedYear": 2001,
+    "website": "https://www.fusion-partners.in",
+    "status": "public"
+  },
+  {
+    "id": 175,
+    "name": "Fusion Consulting",
+    "industry": "Pharmaceuticals",
+    "location": "Ahmedabad, India",
+    "employeeCount": 4869,
+    "foundedYear": 2019,
+    "website": "https://www.fusion-consulting.in",
+    "status": "stealth"
+  },
+  {
+    "id": 176,
+    "name": "Fusion Logistics",
+    "industry": "Food & Beverage",
+    "location": "Jaipur, India",
+    "employeeCount": 863,
+    "foundedYear": 2021,
+    "website": "https://www.fusion-logistics.in",
+    "status": "public"
+  },
+  {
+    "id": 177,
+    "name": "Fusion Media",
+    "industry": "Clean Energy",
+    "location": "Kolkata, India",
+    "employeeCount": 2996,
+    "foundedYear": 2000,
+    "website": "https://www.fusion-media.in",
+    "status": "private"
+  },
+  {
+    "id": 178,
+    "name": "Fusion Soft",
+    "industry": "Fintech",
+    "location": "Trichy, India",
+    "employeeCount": 4415,
+    "foundedYear": 1999,
+    "website": "https://www.fusion-soft.in",
+    "status": "private"
+  },
+  {
+    "id": 179,
+    "name": "Fusion Energy",
+    "industry": "Healthtech",
+    "location": "Hyderabad, India",
+    "employeeCount": 4573,
+    "foundedYear": 2004,
+    "website": "https://www.fusion-energy.in",
+    "status": "public"
+  },
+  {
+    "id": 180,
+    "name": "Fusion Foods",
+    "industry": "Pharmaceuticals",
+    "location": "Pune, India",
+    "employeeCount": 140,
+    "foundedYear": 2013,
+    "website": "https://www.fusion-foods.in",
+    "status": "private"
+  },
+  {
+    "id": 181,
+    "name": "Catalyst Technologies",
+    "industry": "Pharmaceuticals",
+    "location": "Bhubaneswar, India",
+    "employeeCount": 3648,
+    "foundedYear": 2005,
+    "website": "https://www.catalyst-technologies.in",
+    "status": "public"
+  },
+  {
+    "id": 182,
+    "name": "Catalyst Systems",
+    "industry": "Healthtech",
+    "location": "Ahmedabad, India",
+    "employeeCount": 3953,
+    "foundedYear": 1998,
+    "website": "https://www.catalyst-systems.in",
+    "status": "active"
+  },
+  {
+    "id": 183,
+    "name": "Catalyst Solutions",
+    "industry": "Telecom",
+    "location": "Bhubaneswar, India",
+    "employeeCount": 646,
+    "foundedYear": 2013,
+    "website": "https://www.catalyst-solutions.in",
+    "status": "active"
+  },
+  {
+    "id": 184,
+    "name": "Catalyst Labs",
+    "industry": "AgriTech",
+    "location": "Chennai, India",
+    "employeeCount": 4650,
+    "foundedYear": 2004,
+    "website": "https://www.catalyst-labs.in",
+    "status": "active"
+  },
+  {
+    "id": 185,
+    "name": "Catalyst Industries",
+    "industry": "Gaming",
+    "location": "Pune, India",
+    "employeeCount": 4611,
+    "foundedYear": 2019,
+    "website": "https://www.catalyst-industries.in",
+    "status": "acquired"
+  },
+  {
+    "id": 186,
+    "name": "Catalyst Analytics",
+    "industry": "Food & Beverage",
+    "location": "Thiruvananthapuram, India",
+    "employeeCount": 1888,
+    "foundedYear": 2019,
+    "website": "https://www.catalyst-analytics.in",
+    "status": "stealth"
+  },
+  {
+    "id": 187,
+    "name": "Catalyst Networks",
+    "industry": "Telecom",
+    "location": "Nagpur, India",
+    "employeeCount": 3666,
+    "foundedYear": 2004,
+    "website": "https://www.catalyst-networks.in",
+    "status": "stealth"
+  },
+  {
+    "id": 188,
+    "name": "Catalyst Ventures",
+    "industry": "Retail",
+    "location": "Jaipur, India",
+    "employeeCount": 4698,
+    "foundedYear": 2014,
+    "website": "https://www.catalyst-ventures.in",
+    "status": "active"
+  },
+  {
+    "id": 189,
+    "name": "Catalyst Holdings",
+    "industry": "Food & Beverage",
+    "location": "Goa, India",
+    "employeeCount": 852,
+    "foundedYear": 2019,
+    "website": "https://www.catalyst-holdings.in",
+    "status": "public"
+  },
+  {
+    "id": 190,
+    "name": "Catalyst Enterprises",
+    "industry": "Cybersecurity",
+    "location": "Ahmedabad, India",
+    "employeeCount": 705,
+    "foundedYear": 2000,
+    "website": "https://www.catalyst-enterprises.in",
+    "status": "public"
+  },
+  {
+    "id": 191,
+    "name": "Catalyst Dynamics",
+    "industry": "AI/ML",
+    "location": "Visakhapatnam, India",
+    "employeeCount": 654,
+    "foundedYear": 2000,
+    "website": "https://www.catalyst-dynamics.in",
+    "status": "active"
+  },
+  {
+    "id": 192,
+    "name": "Catalyst Works",
+    "industry": "Retail",
+    "location": "Nagpur, India",
+    "employeeCount": 4904,
+    "foundedYear": 2010,
+    "website": "https://www.catalyst-works.in",
+    "status": "private"
+  },
+  {
+    "id": 193,
+    "name": "Catalyst Digital",
+    "industry": "Healthtech",
+    "location": "Kolkata, India",
+    "employeeCount": 2400,
+    "foundedYear": 2017,
+    "website": "https://www.catalyst-digital.in",
+    "status": "private"
+  },
+  {
+    "id": 194,
+    "name": "Catalyst Partners",
+    "industry": "Media & Entertainment",
+    "location": "Mumbai, India",
+    "employeeCount": 1952,
+    "foundedYear": 2003,
+    "website": "https://www.catalyst-partners.in",
+    "status": "stealth"
+  },
+  {
+    "id": 195,
+    "name": "Catalyst Consulting",
+    "industry": "Cybersecurity",
+    "location": "Coimbatore, India",
+    "employeeCount": 980,
+    "foundedYear": 2012,
+    "website": "https://www.catalyst-consulting.in",
+    "status": "public"
+  },
+  {
+    "id": 196,
+    "name": "Catalyst Logistics",
+    "industry": "AgriTech",
+    "location": "Guwahati, India",
+    "employeeCount": 2216,
+    "foundedYear": 2021,
+    "website": "https://www.catalyst-logistics.in",
+    "status": "public"
+  },
+  {
+    "id": 197,
+    "name": "Catalyst Media",
+    "industry": "Edtech",
+    "location": "Hyderabad, India",
+    "employeeCount": 1399,
+    "foundedYear": 2020,
+    "website": "https://www.catalyst-media.in",
+    "status": "private"
+  },
+  {
+    "id": 198,
+    "name": "Catalyst Soft",
+    "industry": "Food & Beverage",
+    "location": "Goa, India",
+    "employeeCount": 4702,
+    "foundedYear": 2004,
+    "website": "https://www.catalyst-soft.in",
+    "status": "acquired"
+  },
+  {
+    "id": 199,
+    "name": "Catalyst Energy",
+    "industry": "E-commerce",
+    "location": "Nagpur, India",
+    "employeeCount": 2531,
+    "foundedYear": 2017,
+    "website": "https://www.catalyst-energy.in",
+    "status": "acquired"
+  },
+  {
+    "id": 200,
+    "name": "Catalyst Foods",
+    "industry": "Logistics",
+    "location": "Surat, India",
+    "employeeCount": 4463,
+    "foundedYear": 2010,
+    "website": "https://www.catalyst-foods.in",
+    "status": "acquired"
+  }
+]
